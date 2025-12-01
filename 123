@@ -1,0 +1,1 @@
+pip install comtypes==1.4.11 customtkinter==5.2.2 darkdetect==0.8.0 dxcam==0.0.5 numpy==1.23.0 opencv-python==4.11.0.86 packaging==25.0 pyserial==3.5
